@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.x402aff.xyz"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/banner.png" alt="x402aff - Split every payment. Builder-code affiliation for x402: give the apps that send you paying users a cut, enforced on-chain at settlement. One line on the client, no facilitator of your own to run. 10% default builder cut, 1 line on the buyer's client, 0 contracts to run, 7 mainnet fork tests." width="100%" /></a>
+  <a href="https://www.x402aff.xyz"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/readme-hero.jpg" alt="x402aff - Split every payment. Shown as the x402aff mark, a dashed chain link with a black split, inside a white ring over a dusk sky and a sea of clouds." width="100%" /></a>
 </p>
 
 <p align="center">
