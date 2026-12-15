@@ -29,6 +29,9 @@ on:
         options: [both, pypi, npm]
         default: both
 
+permissions:
+  contents: read
+
 jobs:
   # Mirror ci.yml so a tag can only publish a tree that passes CI. Both publish
   # jobs below `needs` this. The two matrix legs cover the same version floors and
