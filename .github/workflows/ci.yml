@@ -13,6 +13,9 @@ on:
 # Pinned to ubuntu-24.04: ubuntu-latest is 26.04, which has no Python 3.9
 # (the floor the python job tests).
 
+permissions:
+  contents: read
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
