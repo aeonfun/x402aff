@@ -1,27 +1,29 @@
 <p align="center">
-  <a href="https://www.x402aff.xyz"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/readme-hero.jpg" alt="x402aff - Split every payment. Shown as the x402aff mark, a dashed chain link with a black split, inside a white ring over a dusk sky and a sea of clouds." width="100%" /></a>
+  <img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/readme-hero.jpg" alt="x402aff - Split every payment. Shown as the x402aff mark, a dashed chain link with a black split, inside a white ring over a dusk sky and a sea of clouds." width="100%" />
 </p>
 
+<h1 align="center">x402aff</h1>
+
 <p align="center">
-  <strong>Get it&nbsp;→</strong>&nbsp;&nbsp;
+  <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;&nbsp;
   <a href="https://github.com/aeonfun/x402aff/stargazers"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-star.svg" alt="Star x402aff on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://pypi.org/project/x402aff/"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-pypi.svg" alt="x402aff on PyPI" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://www.npmjs.com/package/x402aff"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-npm.svg" alt="x402aff on npm" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="https://www.miroshark.xyz/x402aff"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-dashboard.svg" alt="Live claims dashboard at miroshark.xyz/x402aff" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="./docs/INTEGRATION.md"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-docs.svg" alt="Integration docs" height="34" align="absmiddle"></a>
+  <a href="https://www.aeon.fun/products#x402aff"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-site.svg" alt="x402aff on aeon.fun" height="34" align="absmiddle"></a>&nbsp;&nbsp;
+  <a href="https://x.com/aeonframework"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/proof.webp" alt="The kit in four numbers: 10% default builder cut (1000 bps, set anywhere from 0 to 10000), 1 line on the buyer's client, 0 contracts to run, 7 mainnet-fork tests (5 of them adversarial)." width="100%" />
+  <strong>The affiliation layer for the agent economy.</strong><br>
+  Turn your x402 endpoint affiliate-ready in one line.
 </p>
 
 <div align="center">
 
-[![PyPI](https://img.shields.io/pypi/v/x402aff?logo=pypi&logoColor=white&label=pypi)](https://pypi.org/project/x402aff/)
-[![npm](https://img.shields.io/npm/v/x402aff?logo=npm&logoColor=white&label=npm)](https://www.npmjs.com/package/x402aff)
-[![CI](https://github.com/aeonfun/x402aff/actions/workflows/ci.yml/badge.svg)](https://github.com/aeonfun/x402aff/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
-[![Dashboard](https://img.shields.io/badge/dashboard-miroshark.xyz%2Fx402aff-blue)](https://www.miroshark.xyz/x402aff)
+[![pypi](https://img.shields.io/pypi/v/x402aff?style=flat-square&label=pypi&color=F4EFE1&labelColor=0d0c0a&logo=pypi&logoColor=F4EFE1)](https://pypi.org/project/x402aff/)
+[![npm](https://img.shields.io/npm/v/x402aff?style=flat-square&label=npm&color=F4EFE1&labelColor=0d0c0a&logo=npm&logoColor=F4EFE1)](https://www.npmjs.com/package/x402aff)
+[![ci](https://img.shields.io/github/actions/workflow/status/aeonfun/x402aff/ci.yml?branch=main&style=flat-square&label=ci&color=F4EFE1&labelColor=0d0c0a)](https://github.com/aeonfun/x402aff/actions/workflows/ci.yml)
+[![license](https://img.shields.io/badge/license-MIT-F4EFE1?style=flat-square&labelColor=0d0c0a)](./LICENSE)
 
 </div>
 
@@ -34,6 +36,10 @@ payment so the builder whose app drove it earns a share (default **10%**). The c
 lands in an ownerless, immutable [0xSplits](https://splits.org) contract at
 settlement, so once it's there **nobody - including you - can redirect it**. That's
 what makes it a credible offer rather than a promise.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/proof.webp" alt="The kit in four numbers: 10% default builder cut (1000 bps, set anywhere from 0 to 10000), 1 line on the buyer's client, 0 contracts to run, 7 mainnet-fork tests (5 of them adversarial)." width="100%" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/problem.webp" alt="Off-chain affiliate promises vs. an on-chain split. Before: you track referrals in a database, pay out monthly, and can change the rate or pause payouts; builders cannot verify a thing. After, with x402aff: the payment lands in an ownerless 0xSplits contract, split at settlement in the same USDC transfer, recipients and ratio baked into the address, and anyone can trigger the payout." width="100%" />
@@ -305,7 +311,7 @@ cd fork-test && forge test     # mainnet-fork proof
 
 ## References
 
-- Website and developer docs: [www.x402aff.xyz](https://www.x402aff.xyz) · [developers](https://www.x402aff.xyz/developers) · [llms.txt](https://www.x402aff.xyz/llms.txt)
+- Website and developer docs: [www.aeon.fun](https://www.aeon.fun/products#x402aff) · [developers](https://www.x402aff.xyz/developers) · [llms.txt](https://www.x402aff.xyz/llms.txt)
 - Agent skill: [`skills/x402aff/SKILL.md`](./skills/x402aff/SKILL.md), install it into your coding agent with `npx skills add aeonfun/x402aff`
 - [ERC-8021 builder-code spec](https://github.com/x402-foundation/x402/blob/main/specs/extensions/builder_code.md) · [CDP Builder Codes](https://docs.cdp.coinbase.com/x402/core-concepts/builder-codes)
 - [Base Builder Codes](https://docs.base.org/apps/builder-codes/builder-codes) · registry [`github.com/base/builder-codes`](https://github.com/base/builder-codes)
@@ -314,14 +320,14 @@ cd fork-test && forge test     # mainnet-fork proof
 ---
 
 <p align="center">
-  <a href="https://www.x402aff.xyz"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/jackpot.webp" alt="A clay arcade cabinet spilling lime coins" width="360" /></a>
+  <a href="https://www.aeon.fun/products#x402aff"><img src="https://raw.githubusercontent.com/aeonfun/x402aff/main/docs/images/jackpot.webp" alt="A clay arcade cabinet spilling lime coins" width="360" /></a>
 </p>
 
 <h3 align="center">Give builders a reason to send you buyers.</h3>
 
 <p align="center">
   MIT licensed. Python and TypeScript. Live on Base mainnet.<br />
-  <a href="https://www.x402aff.xyz"><b>www.x402aff.xyz</b></a>
+  <a href="https://www.aeon.fun/products#x402aff"><b>www.aeon.fun</b></a>
 </p>
 
 ---
